@@ -16,8 +16,8 @@ Lectures will take place every Wednesday 16:00-17:30 at lecture hall 1.002 (Hör
 |                         | 30. Dec | No Lecure                   |
 |                         | 06. Jan | No Lecure                   |
 |              Lecture 9  | 13. Jan | Predictive Data Mining II   |
-|   Assignment/Lecture 10 | 20. Jan | Predictive Data Mining III  |
-|              Lecture 11 | 27. Jan | Recap                       |
+|                         | 20. Jan | No Lecture                  |
+|   Assignment/Lecture 10 | 27. Jan | AA + Grokking/Recap         |
 |              Exam 1     | 24. Feb | First take                  |
 |              Exam 2     | 31. Mar | Second take                 |
 
